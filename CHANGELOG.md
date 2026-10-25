@@ -1,0 +1,1 @@
+Fixed crashes with other mods backporting neoforge data conditions https://github.com/Nikdo53/NeoBackports/issues/2
