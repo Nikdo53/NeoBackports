@@ -3,8 +3,14 @@ package net.nikdo53.neobackports.screen;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.screens.*;
+import net.minecraft.client.gui.screens.worldselection.CreateWorldScreen;
+import net.minecraft.client.gui.screens.worldselection.EditWorldScreen;
+import net.minecraft.client.gui.screens.worldselection.SelectWorldScreen;
+import net.minecraft.client.gui.screens.worldselection.WorldSelectionList;
 import net.minecraft.client.renderer.PanoramaRenderer;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraftforge.client.gui.ModListScreen;
 import net.nikdo53.neobackports.NeoBackports;
 import org.jetbrains.annotations.Nullable;
 
@@ -52,5 +58,18 @@ public class BlurScreenBackports {
             }
             return false;
         });
+    }
+
+    public static boolean shouldBlurByDefault(Screen screen){
+        return screen instanceof OptionsScreen
+                || screen instanceof OptionsSubScreen
+                || screen instanceof CreateWorldScreen
+                || screen instanceof SelectWorldScreen
+                || screen instanceof EditWorldScreen
+                || screen instanceof CreateFlatWorldScreen
+                || screen instanceof ReceivingLevelScreen
+                || screen instanceof PauseScreen
+
+                || screen instanceof ModListScreen;
     }
 }

@@ -111,5 +111,9 @@
 
   "net/minecraft/world/level/Level": [
     "net/nikdo53/neobackports/extensions/ILevelExtension"
+  ],
+
+  "net/minecraft/client/gui/screens/Screen": [
+    "net/nikdo53/neobackports/extensions/IScreenBlurExtension"
   ]
 }
